@@ -1,0 +1,7 @@
+*
+!/.gitignore
+!/.gitattributes
+!/build.json
+!/plugin-source/
+!/plugin-source/**
+!/Orphans\ of\ the\ Commonwealth\ -\ Vanilla\ Plus.manifest.json

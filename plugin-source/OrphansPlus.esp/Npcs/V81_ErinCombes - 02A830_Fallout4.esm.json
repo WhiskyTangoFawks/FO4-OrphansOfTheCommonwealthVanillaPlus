@@ -1,0 +1,136 @@
+{
+  "FormKey": "02A830:Fallout4.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "V81_ErinCombes",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Female",
+    "AutoCalcStats",
+    "Unique"
+  ],
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 6
+  },
+  "DispositionBase": 35,
+  "Factions": [
+    {
+      "Faction": "0581B3:Fallout4.esm"
+    },
+    {
+      "Faction": "0581B4:Fallout4.esm"
+    },
+    {
+      "Faction": "245D23:Fallout4.esm"
+    }
+  ],
+  "Voice": "02A89C:Fallout4.esm",
+  "Race": "11D83F:Fallout4.esm",
+  "AttackRace": "11D83F:Fallout4.esm",
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "02332C:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Packages": [
+    "10FB0D:Fallout4.esm",
+    "04945A:Fallout4.esm",
+    "04945B:Fallout4.esm",
+    "238479:Fallout4.esm",
+    "043A78:Fallout4.esm",
+    "049459:Fallout4.esm",
+    "1B2B22:Fallout4.esm"
+  ],
+  "Class": "01326B:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Erin Combes"
+  },
+  "ShortName": {
+    "TargetLanguage": "English",
+    "Value": "Erin"
+  },
+  "CalculatedHealth": 190,
+  "CalculatedActionPoints": 50,
+  "GearedUpWeapons": 1,
+  "HeadParts": [
+    "247508:Fallout4.esm",
+    "00A7F1:Orphans.esp"
+  ],
+  "HairColor": "19EE60:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 1.0,
+  "NAM7": 0.0,
+  "HeightMax": 1.0,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "DefaultOutfit": "1D6048:Fallout4.esm",
+  "CrimeFaction": "0581B3:Fallout4.esm",
+  "TextureLighting": "#9E9896",
+  "FaceTintingLayers": [
+    {
+      "DataType": "Value",
+      "Index": 1212,
+      "Value": 1.0,
+      "TENDDataTypeState": [
+        "Break0"
+      ]
+    },
+    {
+      "DataType": "ValueAndColor",
+      "Index": 1225,
+      "Value": 1.0,
+      "Color": "#009E9896",
+      "TemplateColorIndex": 1236
+    }
+  ],
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

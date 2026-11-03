@@ -1,0 +1,164 @@
+{
+  "FormKey": "005C83:DLCCoast.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "DLC03SmallBertha",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "ObjectBounds": {
+    "First": "-22, -14, 0",
+    "Second": "22, 14, 128"
+  },
+  "Flags": [
+    "Female",
+    "Essential",
+    "AutoCalcStats",
+    "Unique"
+  ],
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 10
+  },
+  "DispositionBase": 35,
+  "Factions": [
+    {
+      "Faction": "005C7E:DLCCoast.esm"
+    },
+    {
+      "Faction": "005C7F:DLCCoast.esm"
+    }
+  ],
+  "Voice": "005C87:DLCCoast.esm",
+  "Race": "11D83F:Fallout4.esm",
+  "AttackRace": "11D83F:Fallout4.esm",
+  "CombatOverridePackageList": "04223F:Fallout4.esm",
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "02332A:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "188A98:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "Aggression": "Aggressive",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsFriendsAndAllies",
+  "Packages": [
+    "0095C9:DLCCoast.esm",
+    "005CAD:DLCCoast.esm"
+  ],
+  "Keywords": [
+    "022E49:Fallout4.esm",
+    "114CC3:Fallout4.esm"
+  ],
+  "Class": "20F487:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Small Bertha"
+  },
+  "ShortName": {
+    "TargetLanguage": "English",
+    "Value": "Small Bertha"
+  },
+  "CalculatedHealth": 185,
+  "CalculatedActionPoints": 50,
+  "GearedUpWeapons": 1,
+  "HeadParts": [
+    "00A7F2:Orphans.esp"
+  ],
+  "HairColor": "19EE62:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 1.0,
+  "NAM7": 0.0,
+  "HeightMax": 1.0,
+  "Weight": {
+    "Thin": 0.3333,
+    "Muscular": 0.3333,
+    "Fat": 0.3333
+  },
+  "SoundLevel": "Normal",
+  "DefaultOutfit": "1681B7:Fallout4.esm",
+  "CrimeFaction": "005C7F:DLCCoast.esm",
+  "TextureLighting": "#F7EFEE",
+  "Morphs": [
+    {
+      "Key": 11,
+      "Value": 0.565
+    },
+    {
+      "Key": 9,
+      "Value": -0.416
+    },
+    {
+      "Key": 15,
+      "Value": 0.379
+    },
+    {
+      "Key": 17,
+      "Value": 0.578
+    }
+  ],
+  "FaceTintingLayers": [
+    {
+      "DataType": "Value",
+      "Index": 1212,
+      "Value": 0.98,
+      "TENDDataTypeState": [
+        "Break0"
+      ]
+    }
+  ],
+  "BodyMorphRegionValues": {
+    "Head": 0.09,
+    "UpperTorso": -0.27,
+    "Arms": -0.33,
+    "LowerTorso": -0.44,
+    "Legs": -0.57
+  },
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

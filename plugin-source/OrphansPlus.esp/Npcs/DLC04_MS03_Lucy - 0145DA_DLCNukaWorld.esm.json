@@ -1,0 +1,185 @@
+{
+  "FormKey": "0145DA:DLCNukaWorld.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "DLC04_MS03_Lucy",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Female",
+    "Essential",
+    "AutoCalcStats",
+    "Unique",
+    "Invulnerable"
+  ],
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 30
+  },
+  "DispositionBase": 35,
+  "Factions": [
+    {
+      "Faction": "03E0C8:Fallout4.esm"
+    }
+  ],
+  "Voice": "02AF13:DLCNukaWorld.esm",
+  "Race": "11D83F:Fallout4.esm",
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    }
+  ],
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Packages": [
+    "040D12:DLCNukaWorld.esm",
+    "03850C:DLCNukaWorld.esm"
+  ],
+  "Keywords": [
+    "03D28F:Fallout4.esm",
+    "0FA851:Fallout4.esm"
+  ],
+  "Class": "01326B:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Girl"
+  },
+  "CalculatedHealth": 430,
+  "CalculatedActionPoints": 50,
+  "GearedUpWeapons": 1,
+  "HeadParts": [
+    "0BF657:Fallout4.esm",
+    "0BF658:Fallout4.esm",
+    "0BF659:Fallout4.esm",
+    "0CFB4E:Fallout4.esm",
+    "11D801:Fallout4.esm",
+    "11D804:Fallout4.esm",
+    "11E7B1:Fallout4.esm",
+    "009132:Orphans.esp"
+  ],
+  "HairColor": "0A042D:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 1.0,
+  "NAM7": 0.0,
+  "HeightMax": 1.0,
+  "Weight": {
+    "Thin": 0.3307,
+    "Muscular": 0.1388,
+    "Fat": 0.5305
+  },
+  "SoundLevel": "Normal",
+  "DefaultOutfit": "0145DB:DLCNukaWorld.esm",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#E9DAD8",
+  "Morphs": [
+    {
+      "Key": 2,
+      "Value": 0.654806
+    },
+    {
+      "Key": 11,
+      "Value": -0.942294
+    },
+    {
+      "Key": 9,
+      "Value": -0.119187
+    },
+    {
+      "Key": 14,
+      "Value": 0.52531
+    },
+    {
+      "Key": 10,
+      "Value": 0.523548
+    },
+    {
+      "Key": 17,
+      "Value": -0.585752
+    },
+    {
+      "Key": 15,
+      "Value": 0.222184
+    },
+    {
+      "Key": 8,
+      "Value": -0.725877
+    }
+  ],
+  "FaceTintingLayers": [
+    {
+      "DataType": "Value",
+      "Index": 1161,
+      "TENDDataTypeState": [
+        "Break0"
+      ]
+    },
+    {
+      "DataType": "ValueAndColor",
+      "Index": 1182,
+      "Value": 0.25,
+      "Color": "#00000000",
+      "TemplateColorIndex": 1183
+    },
+    {
+      "DataType": "Value",
+      "Index": 1192,
+      "Value": 0.66,
+      "TENDDataTypeState": [
+        "Break0"
+      ]
+    },
+    {
+      "DataType": "Value",
+      "Index": 1213,
+      "Value": 1.0,
+      "TENDDataTypeState": [
+        "Break0"
+      ]
+    },
+    {
+      "DataType": "ValueAndColor",
+      "Index": 1225,
+      "Value": 1.0,
+      "Color": "#00E9DAD8",
+      "TemplateColorIndex": 1229
+    }
+  ],
+  "BodyMorphRegionValues": {
+    "UpperTorso": -0.34,
+    "LowerTorso": -0.26
+  },
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

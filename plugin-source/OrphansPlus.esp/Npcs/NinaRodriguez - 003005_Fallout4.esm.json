@@ -1,0 +1,138 @@
+{
+  "FormKey": "003005:Fallout4.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "NinaRodriguez",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "ObjectBounds": {
+    "First": "-22, -14, 0",
+    "Second": "22, 14, 128"
+  },
+  "Flags": [
+    "Female",
+    "AutoCalcStats",
+    "Unique"
+  ],
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 6
+  },
+  "DispositionBase": 35,
+  "Factions": [
+    {
+      "Faction": "002CB3:Fallout4.esm"
+    },
+    {
+      "Faction": "002CB4:Fallout4.esm"
+    },
+    {
+      "Faction": "064127:Fallout4.esm"
+    }
+  ],
+  "Voice": "023339:Fallout4.esm",
+  "Race": "11D83F:Fallout4.esm",
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "02332A:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "064129:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsAllies",
+  "Packages": [
+    "143AF8:Fallout4.esm",
+    "002F76:Fallout4.esm",
+    "004E11:Fallout4.esm",
+    "136327:Fallout4.esm"
+  ],
+  "Keywords": [
+    "0C866D:Fallout4.esm"
+  ],
+  "Class": "02333A:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Nina Rodriguez"
+  },
+  "ShortName": {
+    "TargetLanguage": "English",
+    "Value": "Nina"
+  },
+  "CalculatedHealth": 165,
+  "CalculatedActionPoints": 50,
+  "GearedUpWeapons": 1,
+  "HeadParts": [
+    "247508:Fallout4.esm",
+    "009132:Orphans.esp"
+  ],
+  "HairColor": "19EE5E:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 1.0,
+  "NAM7": 0.0,
+  "HeightMax": 1.0,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "DefaultOutfit": "00E4FC:Orphans.esp",
+  "CrimeFaction": "002CB4:Fallout4.esm",
+  "TextureLighting": "#BFAEAA",
+  "FaceTintingLayers": [
+    {
+      "DataType": "ValueAndColor",
+      "Index": 1225,
+      "Value": 1.0,
+      "Color": "#00BFAEAA",
+      "TemplateColorIndex": 1234
+    }
+  ],
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "FormKey": "002F15:Fallout4.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "PetePembroke",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "ObjectBounds": {
+    "First": "-22, -14, 0",
+    "Second": "22, 14, 128"
+  },
+  "Flags": [
+    "AutoCalcStats",
+    "Unique"
+  ],
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 6
+  },
+  "DispositionBase": 35,
+  "Unknown": -32768,
+  "Factions": [
+    {
+      "Faction": "002CB3:Fallout4.esm"
+    },
+    {
+      "Faction": "002CB4:Fallout4.esm"
+    },
+    {
+      "Faction": "0644E1:Fallout4.esm"
+    },
+    {
+      "Faction": "0C8667:Fallout4.esm"
+    }
+  ],
+  "Voice": "02333C:Fallout4.esm",
+  "Race": "11D83F:Fallout4.esm",
+  "AttackRace": "013746:Fallout4.esm",
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "02332A:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "0644DF:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsAllies",
+  "Packages": [
+    "143AF9:Fallout4.esm",
+    "004E31:Fallout4.esm",
+    "08C147:Fallout4.esm",
+    "08C148:Fallout4.esm",
+    "002F76:Fallout4.esm",
+    "136327:Fallout4.esm"
+  ],
+  "Keywords": [
+    "03D290:Fallout4.esm",
+    "0C866F:Fallout4.esm"
+  ],
+  "Class": "02333A:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Pete Pembroke"
+  },
+  "ShortName": {
+    "TargetLanguage": "English",
+    "Value": "Pete"
+  },
+  "CalculatedHealth": 165,
+  "CalculatedActionPoints": 50,
+  "GearedUpWeapons": 1,
+  "HeadParts": [
+    "20D6D6:Fallout4.esm",
+    "247507:Fallout4.esm"
+  ],
+  "HairColor": "19EE68:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 1.0,
+  "NAM7": 0.0,
+  "HeightMax": 1.0,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "DefaultOutfit": "00E4FA:Orphans.esp",
+  "CrimeFaction": "002CB4:Fallout4.esm",
+  "TextureLighting": "#E9DAD8",
+  "FaceTintingLayers": [
+    {
+      "DataType": "ValueAndColor",
+      "Index": 1214,
+      "Value": 1.0,
+      "Color": "#00E9DAD8",
+      "TemplateColorIndex": 1216
+    }
+  ],
+  "FaceMorphs": [
+    {
+      "Index": 0,
+      "Position": "0, 0, -0.3"
+    },
+    {
+      "Index": 3,
+      "Position": "0, -0.64, -0.33"
+    },
+    {
+      "Index": 4,
+      "Position": "0, 0, 0.32"
+    },
+    {
+      "Index": 9,
+      "Position": "0, 0.23, 0.06"
+    },
+    {
+      "Index": 10,
+      "Position": "-1, -0.09, 0"
+    },
+    {
+      "Index": 27,
+      "Position": "-0.55, 0, 0"
+    },
+    {
+      "Index": 921646269,
+      "Position": "0, 0.21, 0.2"
+    },
+    {
+      "Index": 921646270,
+      "Position": "0, 0, 0.19"
+    },
+    {
+      "Index": 921646271,
+      "Position": "0, 0, 0.01",
+      "Scale": -0.02
+    },
+    {
+      "Index": 921646272,
+      "Position": "0, -0.32, 0"
+    },
+    {
+      "Index": 921646273,
+      "Position": "0.05, -0.93, -0.71"
+    },
+    {
+      "Index": 921646275,
+      "Position": "0.03, 0.51, -0.82",
+      "Scale": 0.34
+    },
+    {
+      "Index": 921646277,
+      "Position": "0, -0.12, 0"
+    },
+    {
+      "Index": 921646279,
+      "Position": "0, 0, 0.66"
+    }
+  ],
+  "MajorFlags": [
+    "0x40000"
+  ]
+}
