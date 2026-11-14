@@ -142,61 +142,75 @@
   "FaceMorphs": [
     {
       "Index": 0,
-      "Position": "0, 0, -0.3"
+      "Position": "0, 0, -0.3",
+      "Unknown": "0x0000000000000000"
     },
     {
       "Index": 3,
-      "Position": "0, -0.64, -0.33"
+      "Position": "0, -0.64, -0.33",
+      "Unknown": "0x0000000000000000"
     },
     {
       "Index": 4,
-      "Position": "0, 0, 0.32"
+      "Position": "0, 0, 0.32",
+      "Unknown": "0x0000000000000000"
     },
     {
       "Index": 9,
-      "Position": "0, 0.23, 0.06"
+      "Position": "0, 0.23, 0.06",
+      "Unknown": "0x0000000000000000"
     },
     {
       "Index": 10,
-      "Position": "-1, -0.09, 0"
+      "Position": "-1, -0.09, 0",
+      "Unknown": "0x0000000000000000"
     },
     {
       "Index": 27,
-      "Position": "-0.55, 0, 0"
+      "Position": "-0.55, 0, 0",
+      "Unknown": "0x0000000000000000"
     },
     {
       "Index": 921646269,
-      "Position": "0, 0.21, 0.2"
+      "Position": "0, 0.21, 0.2",
+      "Unknown": "0x0000000000000000"
     },
     {
       "Index": 921646270,
-      "Position": "0, 0, 0.19"
+      "Position": "0, 0, 0.19",
+      "Unknown": "0x0000000000000000"
     },
     {
       "Index": 921646271,
       "Position": "0, 0, 0.01",
-      "Scale": -0.02
+      "Scale": -0.02,
+      "Unknown": "0x0000000000000000"
     },
     {
       "Index": 921646272,
-      "Position": "0, -0.32, 0"
+      "Position": "0, -0.32, 0",
+      "Unknown": "0x0000000000000000"
     },
     {
       "Index": 921646273,
-      "Position": "0.05, -0.93, -0.71"
+      "Position": "0.05, -0.93, -0.71",
+      "Unknown": "0x0000000000000000"
     },
     {
       "Index": 921646275,
       "Position": "0.03, 0.51, -0.82",
-      "Scale": 0.34
+      "Scale": 0.34,
+      "Unknown": "0x0000000000000000"
     },
     {
       "Index": 921646277,
-      "Position": "0, -0.12, 0"
+      "Position": "0, -0.12, 0",
+      "Unknown": "0x0000000000000000"
     },
     {
       "Index": 921646279,
-      "Position": "0, 0, 0.66"
+      "Position": "0, 0, 0.66",
+      "Unknown": "0x0000000000000000"
     }
   ],
   "MajorFlags": [
